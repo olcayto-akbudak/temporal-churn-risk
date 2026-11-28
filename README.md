@@ -1,5 +1,7 @@
 # Zamansal Müşteri Risk Modeli
 
+[![Verify](https://github.com/olcayto-akbudak/temporal-churn-risk/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/temporal-churn-risk/actions/workflows/ci.yml)
+
 **Depo adı:** `temporal-churn-risk` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 Henüz bilinmeyen gelecek etiketlerinin eğitim setine sızmasını engelleyerek risk skorlamak.
@@ -61,3 +63,9 @@ Kendi hesabınıza taşırken `olcayto-akbudak` alanını değiştirin. Hesap bi
 ## Depo yerleşimi
 
 GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI girişini içerir. `test_core.py` doğrudan bu modülü test eder. Belgeler ve örnek veriler aynı kökte yer alır.
+
+## İlgili çalışmalar
+
+- [E-ticaret abonelik churn analizi](https://github.com/olcayto-akbudak/ecommerce-subscription-churn-sql)
+- [CDC ve SCD2 veri ambarı](https://github.com/olcayto-akbudak/cdc-scd2-warehouse)
+- [Veri temizleme hattı](https://github.com/olcayto-akbudak/data-cleaning-pipeline-pandas)
